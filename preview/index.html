@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV-Series configurator preview</title>
+<link rel="stylesheet" href="../assets/css/studio.css">
+<link rel="stylesheet" href="preview.css">
+
+</head>
+<body>
+<div class="pv-topbar"><span>Trade accounts: volume pricing applies automatically at checkout and on quotes.</span><span>Sales desk · Mon–Fri 8:00–17:00</span></div>
+<header class="pv-header">
+  <a class="pv-logo" href="index.html"><span class="pv-logo__mark"></span>Northline Conveying</a>
+  <nav class="pv-nav"><a href="#">Conveyors</a><a href="#">Components</a><a class="is-active" href="index.html">Configurator</a><a href="#">Downloads</a><a href="admin.html">Pricing rules</a></nav>
+  <div class="pv-header__actions"><a href="#">Account</a><button type="button" class="pv-quote-link" data-bcs-drawer-open>Quote <span data-bcs-quote-count>0</span></button></div>
+</header>
+<main class="pv-main">
+  <nav class="pv-crumbs">Shop / Belt conveyors / CV-Series Modular Belt Conveyor</nav>
+  <div class="bcs-configurator" data-product-id="0" data-quote-target="#bcs-quote-drawer">
+    <div class="bcs-shell">
+    <header class="bcs-head">
+        <div>
+            <p class="bcs-eyebrow">B2B configurator</p>
+            <h2 class="bcs-title">Configure your conveyor line</h2>
+        </div>
+                <div class="bcs-presets" role="group" aria-label="Presets">
+            <span class="bcs-presets__label">Start from</span>
+            <button type="button" class="bcs-chip" data-bcs-preset="standard">Standard line</button>
+            <button type="button" class="bcs-chip" data-bcs-preset="food">Food grade washdown</button>
+            <button type="button" class="bcs-chip" data-bcs-preset="indexing">Servo indexing cell</button>
+        </div>
+            </header>
+
+    <ol class="bcs-steps" aria-label="Configuration steps">
+                <li class="bcs-steps__item is-active">
+            <button type="button" class="bcs-steps__btn" data-bcs-step="0" aria-current="step">
+                <span class="bcs-steps__num">1</span>
+                <span>Build</span>
+            </button>
+        </li>
+                <li class="bcs-steps__item">
+            <button type="button" class="bcs-steps__btn" data-bcs-step="1" >
+                <span class="bcs-steps__num">2</span>
+                <span>Materials</span>
+            </button>
+        </li>
+                <li class="bcs-steps__item">
+            <button type="button" class="bcs-steps__btn" data-bcs-step="2" >
+                <span class="bcs-steps__num">3</span>
+                <span>Drive</span>
+            </button>
+        </li>
+                <li class="bcs-steps__item">
+            <button type="button" class="bcs-steps__btn" data-bcs-step="3">
+                <span class="bcs-steps__num">4</span>
+                <span>Review</span>
+            </button>
+        </li>
+    </ol>
+
+    <div class="bcs-layout">
+        <div class="bcs-panels">
+                        <section class="bcs-panel is-active" data-bcs-panel="0" aria-hidden="false">
+                                <fieldset class="bcs-group" data-bcs-group="frame" data-bcs-type="single">
+                    <legend class="bcs-group__legend">
+                        <span>Frame &amp; belt width</span>
+                        <span class="bcs-group__hint">Choose one</span>
+                    </legend>
+                    <div class="bcs-cards">
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-frame"
+                                   value="w400"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">400</span>
+                            <span class="bcs-card__label">400 mm belt</span>
+                                                        <span class="bcs-card__note">Light parts, cartons up to 25 kg</span>
+                                                        <span class="bcs-card__price">Included</span>
+                        </label>
+                                                <label class="bcs-card is-selected">
+                            <input type="radio"
+                                   name="bcs-frame"
+                                   value="w600"
+                                   checked="checked">
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">600</span>
+                            <span class="bcs-card__label">600 mm belt</span>
+                                                        <span class="bcs-card__note">General purpose, up to 60 kg</span>
+                                                        <span class="bcs-card__price">+$780</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-frame"
+                                   value="w800"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">800</span>
+                            <span class="bcs-card__label">800 mm belt</span>
+                                                        <span class="bcs-card__note">Pallets and crates, up to 120 kg</span>
+                                                        <span class="bcs-card__price">+$1,460</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-frame"
+                                   value="w1000"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">1000</span>
+                            <span class="bcs-card__label">1000 mm belt</span>
+                                                        <span class="bcs-card__note">Heavy loads, up to 200 kg</span>
+                                                        <span class="bcs-card__price">+$2,380</span>
+                        </label>
+                                            </div>
+                </fieldset>
+                                <fieldset class="bcs-group" data-bcs-group="length" data-bcs-type="single">
+                    <legend class="bcs-group__legend">
+                        <span>Conveyor length</span>
+                        <span class="bcs-group__hint">Choose one</span>
+                    </legend>
+                    <div class="bcs-cards">
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-length"
+                                   value="l3"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">L3</span>
+                            <span class="bcs-card__label">3 m</span>
+                                                        <span class="bcs-card__price">Included</span>
+                        </label>
+                                                <label class="bcs-card is-selected">
+                            <input type="radio"
+                                   name="bcs-length"
+                                   value="l6"
+                                   checked="checked">
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">L6</span>
+                            <span class="bcs-card__label">6 m</span>
+                                                        <span class="bcs-card__price">+$1,150</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-length"
+                                   value="l9"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">L9</span>
+                            <span class="bcs-card__label">9 m</span>
+                                                        <span class="bcs-card__price">+$2,240</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-length"
+                                   value="l12"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">L12</span>
+                            <span class="bcs-card__label">12 m</span>
+                                                        <span class="bcs-card__price">+$3,480</span>
+                        </label>
+                                            </div>
+                </fieldset>
+                            </section>
+                        <section class="bcs-panel" data-bcs-panel="1" aria-hidden="true">
+                                <fieldset class="bcs-group" data-bcs-group="material" data-bcs-type="single">
+                    <legend class="bcs-group__legend">
+                        <span>Frame material</span>
+                        <span class="bcs-group__hint">Choose one</span>
+                    </legend>
+                    <div class="bcs-cards">
+                                                <label class="bcs-card is-selected">
+                            <input type="radio"
+                                   name="bcs-material"
+                                   value="carbon"
+                                   checked="checked">
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">CS</span>
+                            <span class="bcs-card__label">Powder coated carbon steel</span>
+                                                        <span class="bcs-card__price">Included</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-material"
+                                   value="ss304"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">S4</span>
+                            <span class="bcs-card__label">Stainless steel 304</span>
+                                                        <span class="bcs-card__price">+18%</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-material"
+                                   value="ss316"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">S6</span>
+                            <span class="bcs-card__label">Stainless steel 316L</span>
+                                                        <span class="bcs-card__price">+31%</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-material"
+                                   value="alu"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">AL</span>
+                            <span class="bcs-card__label">Anodised aluminium profile</span>
+                                                        <span class="bcs-card__price">−$260</span>
+                        </label>
+                                            </div>
+                </fieldset>
+                                <fieldset class="bcs-group" data-bcs-group="belt" data-bcs-type="single">
+                    <legend class="bcs-group__legend">
+                        <span>Belt type</span>
+                        <span class="bcs-group__hint">Choose one</span>
+                    </legend>
+                    <div class="bcs-cards">
+                                                <label class="bcs-card is-selected">
+                            <input type="radio"
+                                   name="bcs-belt"
+                                   value="pvc"
+                                   checked="checked">
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">PVC</span>
+                            <span class="bcs-card__label">PVC, smooth</span>
+                                                        <span class="bcs-card__price">Included</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-belt"
+                                   value="pu"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">PU</span>
+                            <span class="bcs-card__label">Polyurethane, food grade</span>
+                                                        <span class="bcs-card__price">+$340</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-belt"
+                                   value="modular"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">MPC</span>
+                            <span class="bcs-card__label">Modular plastic chain</span>
+                                                        <span class="bcs-card__price">+$690</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-belt"
+                                   value="wire"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">WM</span>
+                            <span class="bcs-card__label">Stainless wire mesh</span>
+                                                        <span class="bcs-card__price">+$980</span>
+                        </label>
+                                            </div>
+                </fieldset>
+                            </section>
+                        <section class="bcs-panel" data-bcs-panel="2" aria-hidden="true">
+                                <fieldset class="bcs-group" data-bcs-group="drive" data-bcs-type="single">
+                    <legend class="bcs-group__legend">
+                        <span>Drive &amp; controls</span>
+                        <span class="bcs-group__hint">Choose one</span>
+                    </legend>
+                    <div class="bcs-cards">
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-drive"
+                                   value="fixed"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">FS</span>
+                            <span class="bcs-card__label">Fixed speed, 0.37 kW</span>
+                                                        <span class="bcs-card__price">Included</span>
+                        </label>
+                                                <label class="bcs-card is-selected">
+                            <input type="radio"
+                                   name="bcs-drive"
+                                   value="vfd"
+                                   checked="checked">
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">VFD</span>
+                            <span class="bcs-card__label">Variable speed with VFD</span>
+                                                        <span class="bcs-card__price">+$860</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="radio"
+                                   name="bcs-drive"
+                                   value="servo"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">SRV</span>
+                            <span class="bcs-card__label">Servo indexing drive</span>
+                                                        <span class="bcs-card__price">+$2,150</span>
+                        </label>
+                                            </div>
+                </fieldset>
+                                <fieldset class="bcs-group" data-bcs-group="addons" data-bcs-type="multi">
+                    <legend class="bcs-group__legend">
+                        <span>Add-ons</span>
+                        <span class="bcs-group__hint">Choose any</span>
+                    </legend>
+                    <div class="bcs-cards">
+                                                <label class="bcs-card is-selected">
+                            <input type="checkbox"
+                                   name="bcs-addons"
+                                   value="sides"
+                                   checked="checked">
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">SG</span>
+                            <span class="bcs-card__label">Side guides, adjustable</span>
+                                                        <span class="bcs-card__price">+$210</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="checkbox"
+                                   name="bcs-addons"
+                                   value="casters"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">LC</span>
+                            <span class="bcs-card__label">Locking swivel casters</span>
+                                                        <span class="bcs-card__price">+$185</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="checkbox"
+                                   name="bcs-addons"
+                                   value="encoder"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">EN</span>
+                            <span class="bcs-card__label">Encoder feedback kit</span>
+                                                        <span class="bcs-card__price">+$420</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="checkbox"
+                                   name="bcs-addons"
+                                   value="guards"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">PG</span>
+                            <span class="bcs-card__label">Polycarbonate safety guards</span>
+                                                        <span class="bcs-card__price">+$530</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="checkbox"
+                                   name="bcs-addons"
+                                   value="washdown"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">WD</span>
+                            <span class="bcs-card__label">IP66 washdown motor</span>
+                                                        <span class="bcs-card__price">+$640</span>
+                        </label>
+                                                <label class="bcs-card">
+                            <input type="checkbox"
+                                   name="bcs-addons"
+                                   value="io"
+                                   >
+                            <span class="bcs-card__check" aria-hidden="true"></span>
+                            <span class="bcs-card__code">JB</span>
+                            <span class="bcs-card__label">PLC I/O junction box</span>
+                                                        <span class="bcs-card__price">+$375</span>
+                        </label>
+                                            </div>
+                </fieldset>
+                            </section>
+            
+            <section class="bcs-panel bcs-review" data-bcs-panel="3" aria-hidden="true">
+                <h3 class="bcs-group__legend">Specification summary</h3>
+                <dl class="bcs-spec" data-bcs-spec></dl>
+            </section>
+
+            <div class="bcs-nav">
+                <button type="button" class="bcs-btn bcs-btn--ghost" data-bcs-prev disabled>Back</button>
+                <button type="button" class="bcs-btn" data-bcs-next>Continue</button>
+            </div>
+        </div>
+
+        <aside class="bcs-summary" aria-live="polite">
+            <div class="bcs-summary__sku">
+                <span class="bcs-summary__label">Configuration SKU</span>
+                <code data-bcs-sku>CV-600-L6-CS-PVC-VFD-SG</code>
+            </div>
+
+            <div class="bcs-summary__price">
+                <span class="bcs-summary__label">Unit price</span>
+                <span class="bcs-price" data-bcs-unit data-value="7200">$7,200.00</span>
+                <span class="bcs-badge" data-bcs-tier-badge>Tier 1–4 · −0%</span>
+            </div>
+
+            <div class="bcs-qty">
+                <label for="bcs-qty-input">Quantity</label>
+                <div class="bcs-qty__control">
+                    <button type="button" data-bcs-qty="-1" aria-label="Decrease quantity">−</button>
+                    <input id="bcs-qty-input" type="number" inputmode="numeric" min="1" value="1" data-bcs-qty-input>
+                    <button type="button" data-bcs-qty="1" aria-label="Increase quantity">+</button>
+                </div>
+                <p class="bcs-qty__next" data-bcs-next-tier></p>
+            </div>
+
+                        <table class="bcs-matrix" data-bcs-matrix>
+                <caption>Volume pricing</caption>
+                <thead><tr><th scope="col">Qty</th><th scope="col">Discount</th><th scope="col">Unit</th></tr></thead>
+                <tbody></tbody>
+            </table>
+            
+            <ul class="bcs-lines" data-bcs-lines></ul>
+
+            <dl class="bcs-totals">
+                <div><dt>Subtotal</dt><dd data-bcs-subtotal>$7,200.00</dd></div>
+                <div class="bcs-totals__save"><dt>Volume savings</dt><dd data-bcs-savings>$0.00</dd></div>
+                <div class="bcs-totals__grand"><dt>Quote total</dt><dd data-bcs-total>$7,200.00</dd></div>
+            </dl>
+
+            <p class="bcs-lead">Lead time <strong data-bcs-lead>15</strong> working days</p>
+            <p class="bcs-ref">Ref <code data-bcs-hash>97AA3AB441</code></p>
+
+            <div class="bcs-alert" data-bcs-alert hidden role="alert"></div>
+
+            <div class="bcs-summary__actions">
+                <button type="button" class="bcs-btn bcs-btn--accent" data-bcs-add>Add to quote</button>
+                <button type="button" class="bcs-btn bcs-btn--ghost" data-bcs-share>Copy share link</button>
+            </div>
+        </aside>
+    </div>
+</div>
+
+  <section class="pv-volume-section">
+    <div class="pv-section-head">
+      <p class="bcs-eyebrow">Wholesale price list</p>
+      <h2>Volume pricing for this configuration</h2>
+      <p>Pick a tier or type a quantity. Prices follow the options selected above.</p>
+    </div>
+    <div class="bcs-volume bcs-volume--columns" data-follow="1"><div class="bcs-volume__head"><div class="bcs-qty__control bcs-volume__qty"><button type="button" data-bcs-qty="-1" aria-label="Decrease quantity">−</button><input type="number" min="1" value="1" data-bcs-qty-input aria-label="Quantity"><button type="button" data-bcs-qty="1" aria-label="Increase quantity">+</button></div><span class="bcs-badge" data-bcs-savings-badge></span></div><div class="bcs-volume__grid" role="list"><div class="bcs-volume__tier is-active" role="listitem" data-min="1" data-max="4" tabindex="0"><span class="bcs-volume__range">1–4 units</span><span class="bcs-volume__unit" data-unit="7200">$7,200.00</span><span class="bcs-volume__disc">List price</span></div><div class="bcs-volume__tier" role="listitem" data-min="5" data-max="9" tabindex="0"><span class="bcs-volume__range">5–9 units</span><span class="bcs-volume__unit" data-unit="6768">$6,768.00</span><span class="bcs-volume__disc">Save 6%</span></div><div class="bcs-volume__tier" role="listitem" data-min="10" data-max="24" tabindex="0"><span class="bcs-volume__range">10–24 units</span><span class="bcs-volume__unit" data-unit="6408">$6,408.00</span><span class="bcs-volume__disc">Save 11%</span></div><div class="bcs-volume__tier" role="listitem" data-min="25" data-max="49" tabindex="0"><span class="bcs-volume__range">25–49 units</span><span class="bcs-volume__unit" data-unit="6048">$6,048.00</span><span class="bcs-volume__disc">Save 16%</span></div><div class="bcs-volume__tier" role="listitem" data-min="50" data-max="" tabindex="0"><span class="bcs-volume__range">50+ units</span><span class="bcs-volume__unit" data-unit="5688">$5,688.00</span><span class="bcs-volume__disc">Save 21%</span></div></div></div>
+  </section>
+  </div>
+
+</main>
+<div class="bcs-drawer-root" id="bcs-quote-drawer" data-success="Thanks. Your quote request is in and our sales team will reply by email.">
+  <button type="button" class="bcs-drawer-trigger" data-bcs-drawer-open aria-controls="bcs-quote-drawer-panel" aria-expanded="false"><span>Quote</span><span class="bcs-drawer-trigger__count" data-bcs-quote-count>0</span></button>
+  <div class="bcs-drawer-backdrop" data-bcs-drawer-close hidden></div>
+<aside class="bcs-drawer" id="bcs-quote-drawer-panel" role="dialog" aria-modal="true" aria-labelledby="bcs-quote-drawer-title" aria-hidden="true">
+    <header class="bcs-drawer__head">
+        <div>
+            <p class="bcs-eyebrow">Request for quotation</p>
+            <h2 id="bcs-quote-drawer-title">Your quote request</h2>
+        </div>
+        <button type="button" class="bcs-drawer__close" data-bcs-drawer-close aria-label="Close quote drawer">&times;</button>
+    </header>
+
+    <div class="bcs-drawer__body">
+        <ul class="bcs-quote-items" data-bcs-quote-items></ul>
+        <p class="bcs-quote-empty" data-bcs-quote-empty>No configurations added yet. Build one in the configurator and choose Add to quote.</p>
+
+        <dl class="bcs-totals" data-bcs-quote-totals hidden>
+            <div><dt>Items</dt><dd data-bcs-quote-units>0</dd></div>
+            <div class="bcs-totals__save"><dt>Volume savings</dt><dd data-bcs-quote-savings>$0.00</dd></div>
+            <div class="bcs-totals__grand"><dt>Estimated total</dt><dd data-bcs-quote-total>$0.00</dd></div>
+        </dl>
+
+        <form class="bcs-rfq" data-bcs-rfq novalidate>
+            <div class="bcs-field"><label>Full name<input name="name" type="text" autocomplete="name" required></label></div>
+            <div class="bcs-field"><label>Work email<input name="email" type="email" autocomplete="email" required></label></div>
+            <div class="bcs-field"><label>Company<input name="company" type="text" autocomplete="organization"></label></div>
+            <div class="bcs-field"><label>Phone<input name="phone" type="tel" autocomplete="tel"></label></div>
+            <div class="bcs-field bcs-field--wide"><label>Project notes<textarea name="notes" rows="3"></textarea></label></div>
+            <button type="submit" class="bcs-btn bcs-btn--accent bcs-field--wide">Send quote request</button>
+            <p class="bcs-rfq__status bcs-field--wide" data-bcs-rfq-status role="status"></p>
+        </form>
+    </div>
+</aside>
+
+</div>
+<script>window.BCS_PREVIEW = true; window.BCS_PREVIEW_CATALOG = {"sku_prefix":"CV","name":"CV-Series Modular Belt Conveyor","base_price":4200,"currency":"USD","lead_days":15,"groups":[{"id":"frame","label":"Frame & belt width","type":"single","step":"Build","choices":[{"id":"w400","label":"400 mm belt","code":"400","price":0,"note":"Light parts, cartons up to 25 kg"},{"id":"w600","label":"600 mm belt","code":"600","price":780,"note":"General purpose, up to 60 kg"},{"id":"w800","label":"800 mm belt","code":"800","price":1460,"note":"Pallets and crates, up to 120 kg"},{"id":"w1000","label":"1000 mm belt","code":"1000","price":2380,"note":"Heavy loads, up to 200 kg"}],"default":"w600"},{"id":"length","label":"Conveyor length","type":"single","step":"Build","choices":[{"id":"l3","label":"3 m","code":"L3","price":0},{"id":"l6","label":"6 m","code":"L6","price":1150},{"id":"l9","label":"9 m","code":"L9","price":2240},{"id":"l12","label":"12 m","code":"L12","price":3480}],"default":"l6"},{"id":"material","label":"Frame material","type":"single","step":"Materials","choices":[{"id":"carbon","label":"Powder coated carbon steel","code":"CS","price":0},{"id":"ss304","label":"Stainless steel 304","code":"S4","price":0,"percent":18,"lead_days":5},{"id":"ss316","label":"Stainless steel 316L","code":"S6","price":0,"percent":31,"lead_days":8},{"id":"alu","label":"Anodised aluminium profile","code":"AL","price":-260}],"default":"carbon"},{"id":"belt","label":"Belt type","type":"single","step":"Materials","choices":[{"id":"pvc","label":"PVC, smooth","code":"PVC","price":0},{"id":"pu","label":"Polyurethane, food grade","code":"PU","price":340},{"id":"modular","label":"Modular plastic chain","code":"MPC","price":690},{"id":"wire","label":"Stainless wire mesh","code":"WM","price":980,"lead_days":6}],"default":"pvc"},{"id":"drive","label":"Drive & controls","type":"single","step":"Drive","choices":[{"id":"fixed","label":"Fixed speed, 0.37 kW","code":"FS","price":0},{"id":"vfd","label":"Variable speed with VFD","code":"VFD","price":860},{"id":"servo","label":"Servo indexing drive","code":"SRV","price":2150,"lead_days":7}],"default":"vfd"},{"id":"addons","label":"Add-ons","type":"multi","step":"Drive","choices":[{"id":"sides","label":"Side guides, adjustable","code":"SG","price":210},{"id":"casters","label":"Locking swivel casters","code":"LC","price":185},{"id":"encoder","label":"Encoder feedback kit","code":"EN","price":420},{"id":"guards","label":"Polycarbonate safety guards","code":"PG","price":530},{"id":"washdown","label":"IP66 washdown motor","code":"WD","price":640},{"id":"io","label":"PLC I/O junction box","code":"JB","price":375}],"default":["sides"]}],"tiers":[{"min":1,"max":4,"discount":0},{"min":5,"max":9,"discount":6},{"min":10,"max":24,"discount":11},{"min":25,"max":49,"discount":16},{"min":50,"max":null,"discount":21}],"rules":[{"type":"requires","when":{"group":"drive","choice":"servo"},"needs":{"group":"addons","choice":"encoder"},"message":"Servo indexing needs the encoder feedback kit."},{"type":"excludes","when":{"group":"material","choice":"alu"},"blocks":{"group":"frame","choice":"w1000"},"message":"Aluminium profile is not rated for the 1000 mm frame."},{"type":"excludes","when":{"group":"belt","choice":"wire"},"blocks":{"group":"material","choice":"alu"},"message":"Wire mesh belts are only supplied on steel frames."},{"type":"requires","when":{"group":"material","choice":"ss316"},"needs":{"group":"addons","choice":"washdown"},"message":"316L washdown builds ship with the IP66 motor."}],"product_id":0}; window.BCS_PREVIEW_PRESETS = [{"id":"standard","label":"Standard line","options":{"frame":"w600","length":"l6","material":"carbon","belt":"pvc","drive":"vfd","addons":["sides"]}},{"id":"food","label":"Food grade washdown","options":{"frame":"w600","length":"l6","material":"ss316","belt":"pu","drive":"vfd","addons":["sides","washdown"]}},{"id":"indexing","label":"Servo indexing cell","options":{"frame":"w400","length":"l3","material":"ss304","belt":"modular","drive":"servo","addons":["encoder","guards","io"]}}];</script>
+<script src="../assets/js/bcs-pricing.js"></script>
+<script src="../assets/js/bcs-configurator.js"></script>
+<script src="../assets/js/bcs-volume-table.js"></script>
+<script src="../assets/js/bcs-quote-drawer.js"></script>
+<script src="preview.js"></script>
+</body>
+</html>

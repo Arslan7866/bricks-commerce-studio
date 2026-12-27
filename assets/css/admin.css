@@ -1,0 +1,20 @@
+/* Commerce Studio admin screen */
+.bcs-admin { max-width: 1240px; }
+.bcs-admin h1 { font-weight: 600; margin-bottom: 12px; }
+.bcs-admin__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 18px;
+}
+.bcs-admin__card {
+  background: #fff;
+  border: 1px solid #dcdcde;
+  border-radius: 6px;
+  padding: 6px 18px 16px;
+}
+.bcs-admin__card--wide { grid-column: 1 / -1; }
+.bcs-admin__card h2 { font-size: 15px; margin: 12px 0; }
+.bcs-admin input[type="number"] { width: 110px; }
+.bcs-admin select { max-width: 280px; }
+.bcs-admin .submit { grid-column: 1 / -1; margin: 0; }

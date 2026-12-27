@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commerce Studio pricing rules</title>
+<link rel="stylesheet" href="../assets/css/studio.css">
+<link rel="stylesheet" href="preview.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+<div class="wp-admin">
+  <div class="wp-bar"><span class="wp-bar__logo">W</span><span>Northline Conveying</span><span class="wp-bar__right">Howdy, Shop manager</span></div>
+  <aside class="wp-menu">
+    <a href="#">Dashboard</a>
+    <a href="#">Posts</a>
+    <a href="#">Media</a>
+    <a href="#">Pages</a>
+    <a href="#" class="wp-menu__parent">WooCommerce</a>
+    <div class="wp-submenu"><a href="#">Orders</a><a href="#">Customers</a><a href="#">Reports</a><a href="#">Settings</a><a href="#" class="is-active">Commerce Studio</a></div>
+    <a href="#">Products</a>
+    <a href="#">Bricks</a>
+    <a href="#">Appearance</a>
+    <a href="#">Plugins</a>
+  </aside>
+  <div class="wp-content">
+    <div class="wrap bcs-admin">
+    <h1>Commerce Studio</h1>
+    
+    <nav class="nav-tab-wrapper bcs-admin__tabs">
+        <a href="#rules" class="nav-tab nav-tab-active">Pricing rules</a>
+        <a href="#quotes" class="nav-tab">Quote requests</a>
+        <a href="#elements" class="nav-tab">Bricks elements</a>
+    </nav>
+
+    <form method="post" class="bcs-admin__grid">
+        <input type="hidden" name="bcs_settings_nonce" value="preview">
+        <section class="bcs-admin__card">
+            <h2>General</h2>
+            <table class="form-table" role="presentation">
+                <tr><th><label for="bcs-product">Catalogue product ID</label></th>
+                    <td><input id="bcs-product" name="bcs[default_product]" type="number" value="1842"></td></tr>
+                <tr><th><label for="bcs-tax">Tax rate (%)</label></th>
+                    <td><input id="bcs-tax" name="bcs[tax_rate]" type="number" step="0.01" value="0"></td></tr>
+                <tr><th><label for="bcs-email">Quote notification email</label></th>
+                    <td><input id="bcs-email" name="bcs[quote_email]" type="email" value="sales@example.com"></td></tr>
+                <tr><th><label for="bcs-prefix">Quote reference prefix</label></th>
+                    <td><input id="bcs-prefix" name="bcs[quote_prefix]" type="text" value="RFQ"></td></tr>
+            </table>
+        </section>
+
+        <section class="bcs-admin__card">
+            <h2>Volume tiers</h2>
+            <table class="widefat striped bcs-admin__tiers">
+                <thead><tr><th>Min qty</th><th>Max qty</th><th>Discount %</th></tr></thead>
+                <tbody>
+                                    <tr>
+                        <td><input type="number" name="bcs_tiers[0][min]" value="1"></td>
+                        <td><input type="number" name="bcs_tiers[0][max]" value="4" placeholder="∞"></td>
+                        <td><input type="number" step="0.1" name="bcs_tiers[0][discount]" value="0"></td>
+                    </tr>
+                                    <tr>
+                        <td><input type="number" name="bcs_tiers[1][min]" value="5"></td>
+                        <td><input type="number" name="bcs_tiers[1][max]" value="9" placeholder="∞"></td>
+                        <td><input type="number" step="0.1" name="bcs_tiers[1][discount]" value="6"></td>
+                    </tr>
+                                    <tr>
+                        <td><input type="number" name="bcs_tiers[2][min]" value="10"></td>
+                        <td><input type="number" name="bcs_tiers[2][max]" value="24" placeholder="∞"></td>
+                        <td><input type="number" step="0.1" name="bcs_tiers[2][discount]" value="11"></td>
+                    </tr>
+                                    <tr>
+                        <td><input type="number" name="bcs_tiers[3][min]" value="25"></td>
+                        <td><input type="number" name="bcs_tiers[3][max]" value="49" placeholder="∞"></td>
+                        <td><input type="number" step="0.1" name="bcs_tiers[3][discount]" value="16"></td>
+                    </tr>
+                                    <tr>
+                        <td><input type="number" name="bcs_tiers[4][min]" value="50"></td>
+                        <td><input type="number" name="bcs_tiers[4][max]" value="" placeholder="∞"></td>
+                        <td><input type="number" step="0.1" name="bcs_tiers[4][discount]" value="21"></td>
+                    </tr>
+                                </tbody>
+            </table>
+        </section>
+
+        <section class="bcs-admin__card bcs-admin__card--wide">
+            <h2>Compatibility rules</h2>
+            <table class="widefat striped">
+                <thead><tr><th>Type</th><th>When</th><th>Then</th><th>Message</th></tr></thead>
+                <tbody>
+                                    <tr>
+                        <td><select name="bcs_rules[0][type]">
+                            <option value="requires" selected="selected">Requires</option>
+                            <option value="excludes" >Excludes</option>
+                        </select></td>
+                        <td><select name="bcs_rules[0][when]">
+                                                        <option value="frame:w400" >Frame &amp; belt width / 400 mm belt</option>
+                                                        <option value="frame:w600" >Frame &amp; belt width / 600 mm belt</option>
+                                                        <option value="frame:w800" >Frame &amp; belt width / 800 mm belt</option>
+                                                        <option value="frame:w1000" >Frame &amp; belt width / 1000 mm belt</option>
+                                                        <option value="length:l3" >Conveyor length / 3 m</option>
+                                                        <option value="length:l6" >Conveyor length / 6 m</option>
+                                                        <option value="length:l9" >Conveyor length / 9 m</option>
+                                                        <option value="length:l12" >Conveyor length / 12 m</option>
+                                                        <option value="material:carbon" >Frame material / Powder coated carbon steel</option>
+                                                        <option value="material:ss304" >Frame material / Stainless steel 304</option>
+                                                        <option value="material:ss316" >Frame material / Stainless steel 316L</option>
+                                                        <option value="material:alu" >Frame material / Anodised aluminium profile</option>
+                                                        <option value="belt:pvc" >Belt type / PVC, smooth</option>
+                                                        <option value="belt:pu" >Belt type / Polyurethane, food grade</option>
+                                                        <option value="belt:modular" >Belt type / Modular plastic chain</option>
+                                                        <option value="belt:wire" >Belt type / Stainless wire mesh</option>
+                                                        <option value="drive:fixed" >Drive &amp; controls / Fixed speed, 0.37 kW</option>
+                                                        <option value="drive:vfd" >Drive &amp; controls / Variable speed with VFD</option>
+                                                        <option value="drive:servo" selected="selected">Drive &amp; controls / Servo indexing drive</option>
+                                                        <option value="addons:sides" >Add-ons / Side guides, adjustable</option>
+                                                        <option value="addons:casters" >Add-ons / Locking swivel casters</option>
+                                                        <option value="addons:encoder" >Add-ons / Encoder feedback kit</option>
+                                                        <option value="addons:guards" >Add-ons / Polycarbonate safety guards</option>
+                                                        <option value="addons:washdown" >Add-ons / IP66 washdown motor</option>
+                                                        <option value="addons:io" >Add-ons / PLC I/O junction box</option>
+                                                    </select></td>
+                        <td><select name="bcs_rules[0][target]">
+                                                        <option value="frame:w400" >Frame &amp; belt width / 400 mm belt</option>
+                                                        <option value="frame:w600" >Frame &amp; belt width / 600 mm belt</option>
+                                                        <option value="frame:w800" >Frame &amp; belt width / 800 mm belt</option>
+                                                        <option value="frame:w1000" >Frame &amp; belt width / 1000 mm belt</option>
+                                                        <option value="length:l3" >Conveyor length / 3 m</option>
+                                                        <option value="length:l6" >Conveyor length / 6 m</option>
+                                                        <option value="length:l9" >Conveyor length / 9 m</option>
+                                                        <option value="length:l12" >Conveyor length / 12 m</option>
+                                                        <option value="material:carbon" >Frame material / Powder coated carbon steel</option>
+                                                        <option value="material:ss304" >Frame material / Stainless steel 304</option>
+                                                        <option value="material:ss316" >Frame material / Stainless steel 316L</option>
+                                                        <option value="material:alu" >Frame material / Anodised aluminium profile</option>
+                                                        <option value="belt:pvc" >Belt type / PVC, smooth</option>
+                                                        <option value="belt:pu" >Belt type / Polyurethane, food grade</option>
+                                                        <option value="belt:modular" >Belt type / Modular plastic chain</option>
+                                                        <option value="belt:wire" >Belt type / Stainless wire mesh</option>
+                                                        <option value="drive:fixed" >Drive &amp; controls / Fixed speed, 0.37 kW</option>
+                                                        <option value="drive:vfd" >Drive &amp; controls / Variable speed with VFD</option>
+                                                        <option value="drive:servo" >Drive &amp; controls / Servo indexing drive</option>
+                                                        <option value="addons:sides" >Add-ons / Side guides, adjustable</option>
+                                                        <option value="addons:casters" >Add-ons / Locking swivel casters</option>
+                                                        <option value="addons:encoder" selected="selected">Add-ons / Encoder feedback kit</option>
+                                                        <option value="addons:guards" >Add-ons / Polycarbonate safety guards</option>
+                                                        <option value="addons:washdown" >Add-ons / IP66 washdown motor</option>
+                                                        <option value="addons:io" >Add-ons / PLC I/O junction box</option>
+                                                    </select></td>
+                        <td><input type="text" class="regular-text" name="bcs_rules[0][message]" value="Servo indexing needs the encoder feedback kit."></td>
+                    </tr>
+                                    <tr>
+                        <td><select name="bcs_rules[1][type]">
+                            <option value="requires" >Requires</option>
+                            <option value="excludes" selected="selected">Excludes</option>
+                        </select></td>
+                        <td><select name="bcs_rules[1][when]">
+                                                        <option value="frame:w400" >Frame &amp; belt width / 400 mm belt</option>
+                                                        <option value="frame:w600" >Frame &amp; belt width / 600 mm belt</option>
+                                                        <option value="frame:w800" >Frame &amp; belt width / 800 mm belt</option>
+                                                        <option value="frame:w1000" >Frame &amp; belt width / 1000 mm belt</option>
+                                                        <option value="length:l3" >Conveyor length / 3 m</option>
+                                                        <option value="length:l6" >Conveyor length / 6 m</option>
+                                                        <option value="length:l9" >Conveyor length / 9 m</option>
+                                                        <option value="length:l12" >Conveyor length / 12 m</option>
+                                                        <option value="material:carbon" >Frame material / Powder coated carbon steel</option>
+                                                        <option value="material:ss304" >Frame material / Stainless steel 304</option>
+                                                        <option value="material:ss316" >Frame material / Stainless steel 316L</option>
+                                                        <option value="material:alu" selected="selected">Frame material / Anodised aluminium profile</option>
+                                                        <option value="belt:pvc" >Belt type / PVC, smooth</option>
+                                                        <option value="belt:pu" >Belt type / Polyurethane, food grade</option>
+                                                        <option value="belt:modular" >Belt type / Modular plastic chain</option>
+                                                        <option value="belt:wire" >Belt type / Stainless wire mesh</option>
+                                                        <option value="drive:fixed" >Drive &amp; controls / Fixed speed, 0.37 kW</option>
+                                                        <option value="drive:vfd" >Drive &amp; controls / Variable speed with VFD</option>
+                                                        <option value="drive:servo" >Drive &amp; controls / Servo indexing drive</option>
+                                                        <option value="addons:sides" >Add-ons / Side guides, adjustable</option>
+                                                        <option value="addons:casters" >Add-ons / Locking swivel casters</option>
+                                                        <option value="addons:encoder" >Add-ons / Encoder feedback kit</option>
+                                                        <option value="addons:guards" >Add-ons / Polycarbonate safety guards</option>
+                                                        <option value="addons:washdown" >Add-ons / IP66 washdown motor</option>
+                                                        <option value="addons:io" >Add-ons / PLC I/O junction box</option>
+                                                    </select></td>
+                        <td><select name="bcs_rules[1][target]">
+                                                        <option value="frame:w400" >Frame &amp; belt width / 400 mm belt</option>
+                                                        <option value="frame:w600" >Frame &amp; belt width / 600 mm belt</option>
+                                                        <option value="frame:w800" >Frame &amp; belt width / 800 mm belt</option>
+                                                        <option value="frame:w1000" selected="selected">Frame &amp; belt width / 1000 mm belt</option>
+                                                        <option value="length:l3" >Conveyor length / 3 m</option>
+                                                        <option value="length:l6" >Conveyor length / 6 m</option>
+                                                        <option value="length:l9" >Conveyor length / 9 m</option>
+                                                        <option value="length:l12" >Conveyor length / 12 m</option>
+                                                        <option value="material:carbon" >Frame material / Powder coated carbon steel</option>
+                                                        <option value="material:ss304" >Frame material / Stainless steel 304</option>
+                                                        <option value="material:ss316" >Frame material / Stainless steel 316L</option>
+                                                        <option value="material:alu" >Frame material / Anodised aluminium profile</option>
+                                                        <option value="belt:pvc" >Belt type / PVC, smooth</option>
+                                                        <option value="belt:pu" >Belt type / Polyurethane, food grade</option>
+                                                        <option value="belt:modular" >Belt type / Modular plastic chain</option>
+                                                        <option value="belt:wire" >Belt type / Stainless wire mesh</option>
+                                                        <option value="drive:fixed" >Drive &amp; controls / Fixed speed, 0.37 kW</option>
+                                                        <option value="drive:vfd" >Drive &amp; controls / Variable speed with VFD</option>
+                                                        <option value="drive:servo" >Drive &amp; controls / Servo indexing drive</option>
+                                                        <option value="addons:sides" >Add-ons / Side guides, adjustable</option>
+                                                        <option value="addons:casters" >Add-ons / Locking swivel casters</option>
+                                                        <option value="addons:encoder" >Add-ons / Encoder feedback kit</option>
+                                                        <option value="addons:guards" >Add-ons / Polycarbonate safety guards</option>
+                                                        <option value="addons:washdown" >Add-ons / IP66 washdown motor</option>
+                                                        <option value="addons:io" >Add-ons / PLC I/O junction box</option>
+                                                    </select></td>
+                        <td><input type="text" class="regular-text" name="bcs_rules[1][message]" value="Aluminium profile is not rated for the 1000 mm frame."></td>
+                    </tr>
+                                    <tr>
+                        <td><select name="bcs_rules[2][type]">
+                            <option value="requires" >Requires</option>
+                            <option value="excludes" selected="selected">Excludes</option>
+                        </select></td>
+                        <td><select name="bcs_rules[2][when]">
+                                                        <option value="frame:w400" >Frame &amp; belt width / 400 mm belt</option>
+                                                        <option value="frame:w600" >Frame &amp; belt width / 600 mm belt</option>
+                                                        <option value="frame:w800" >Frame &amp; belt width / 800 mm belt</option>
+                                                        <option value="frame:w1000" >Frame &amp; belt width / 1000 mm belt</option>
+                                                        <option value="length:l3" >Conveyor length / 3 m</option>
+                                                        <option value="length:l6" >Conveyor length / 6 m</option>
+                                                        <option value="length:l9" >Conveyor length / 9 m</option>
+                                                        <option value="length:l12" >Conveyor length / 12 m</option>
+                                                        <option value="material:carbon" >Frame material / Powder coated carbon steel</option>
+                                                        <option value="material:ss304" >Frame material / Stainless steel 304</option>
+                                                        <option value="material:ss316" >Frame material / Stainless steel 316L</option>
+                                                        <option value="material:alu" >Frame material / Anodised aluminium profile</option>
+                                                        <option value="belt:pvc" >Belt type / PVC, smooth</option>
+                                                        <option value="belt:pu" >Belt type / Polyurethane, food grade</option>
+                                                        <option value="belt:modular" >Belt type / Modular plastic chain</option>
+                                                        <option value="belt:wire" selected="selected">Belt type / Stainless wire mesh</option>
+                                                        <option value="drive:fixed" >Drive &amp; controls / Fixed speed, 0.37 kW</option>
+                                                        <option value="drive:vfd" >Drive &amp; controls / Variable speed with VFD</option>
+                                                        <option value="drive:servo" >Drive &amp; controls / Servo indexing drive</option>
+                                                        <option value="addons:sides" >Add-ons / Side guides, adjustable</option>
+                                                        <option value="addons:casters" >Add-ons / Locking swivel casters</option>
+                                                        <option value="addons:encoder" >Add-ons / Encoder feedback kit</option>
+                                                        <option value="addons:guards" >Add-ons / Polycarbonate safety guards</option>
+                                                        <option value="addons:washdown" >Add-ons / IP66 washdown motor</option>
+                                                        <option value="addons:io" >Add-ons / PLC I/O junction box</option>
+                                                    </select></td>
+                        <td><select name="bcs_rules[2][target]">
+                                                        <option value="frame:w400" >Frame &amp; belt width / 400 mm belt</option>
+                                                        <option value="frame:w600" >Frame &amp; belt width / 600 mm belt</option>
+                                                        <option value="frame:w800" >Frame &amp; belt width / 800 mm belt</option>
+                                                        <option value="frame:w1000" >Frame &amp; belt width / 1000 mm belt</option>
+                                                        <option value="length:l3" >Conveyor length / 3 m</option>
+                                                        <option value="length:l6" >Conveyor length / 6 m</option>
+                                                        <option value="length:l9" >Conveyor length / 9 m</option>
+                                                        <option value="length:l12" >Conveyor length / 12 m</option>
+                                                        <option value="material:carbon" >Frame material / Powder coated carbon steel</option>
+                                                        <option value="material:ss304" >Frame material / Stainless steel 304</option>
+                                                        <option value="material:ss316" >Frame material / Stainless steel 316L</option>
+                                                        <option value="material:alu" selected="selected">Frame material / Anodised aluminium profile</option>
+                                                        <option value="belt:pvc" >Belt type / PVC, smooth</option>
+                                                        <option value="belt:pu" >Belt type / Polyurethane, food grade</option>
+                                                        <option value="belt:modular" >Belt type / Modular plastic chain</option>
+                                                        <option value="belt:wire" >Belt type / Stainless wire mesh</option>
+                                                        <option value="drive:fixed" >Drive &amp; controls / Fixed speed, 0.37 kW</option>
+                                                        <option value="drive:vfd" >Drive &amp; controls / Variable speed with VFD</option>
+                                                        <option value="drive:servo" >Drive &amp; controls / Servo indexing drive</option>
+                                                        <option value="addons:sides" >Add-ons / Side guides, adjustable</option>
+                                                        <option value="addons:casters" >Add-ons / Locking swivel casters</option>
+                                                        <option value="addons:encoder" >Add-ons / Encoder feedback kit</option>
+                                                        <option value="addons:guards" >Add-ons / Polycarbonate safety guards</option>
+                                                        <option value="addons:washdown" >Add-ons / IP66 washdown motor</option>
+                                                        <option value="addons:io" >Add-ons / PLC I/O junction box</option>
+                                                    </select></td>
+                        <td><input type="text" class="regular-text" name="bcs_rules[2][message]" value="Wire mesh belts are only supplied on steel frames."></td>
+                    </tr>
+                                    <tr>
+                        <td><select name="bcs_rules[3][type]">
+                            <option value="requires" selected="selected">Requires</option>
+                            <option value="excludes" >Excludes</option>
+                        </select></td>
+                        <td><select name="bcs_rules[3][when]">
+                                                        <option value="frame:w400" >Frame &amp; belt width / 400 mm belt</option>
+                                                        <option value="frame:w600" >Frame &amp; belt width / 600 mm belt</option>
+                                                        <option value="frame:w800" >Frame &amp; belt width / 800 mm belt</option>
+                                                        <option value="frame:w1000" >Frame &amp; belt width / 1000 mm belt</option>
+                                                        <option value="length:l3" >Conveyor length / 3 m</option>
+                                                        <option value="length:l6" >Conveyor length / 6 m</option>
+                                                        <option value="length:l9" >Conveyor length / 9 m</option>
+                                                        <option value="length:l12" >Conveyor length / 12 m</option>
+                                                        <option value="material:carbon" >Frame material / Powder coated carbon steel</option>
+                                                        <option value="material:ss304" >Frame material / Stainless steel 304</option>
+                                                        <option value="material:ss316" selected="selected">Frame material / Stainless steel 316L</option>
+                                                        <option value="material:alu" >Frame material / Anodised aluminium profile</option>
+                                                        <option value="belt:pvc" >Belt type / PVC, smooth</option>
+                                                        <option value="belt:pu" >Belt type / Polyurethane, food grade</option>
+                                                        <option value="belt:modular" >Belt type / Modular plastic chain</option>
+                                                        <option value="belt:wire" >Belt type / Stainless wire mesh</option>
+                                                        <option value="drive:fixed" >Drive &amp; controls / Fixed speed, 0.37 kW</option>
+                                                        <option value="drive:vfd" >Drive &amp; controls / Variable speed with VFD</option>
+                                                        <option value="drive:servo" >Drive &amp; controls / Servo indexing drive</option>
+                                                        <option value="addons:sides" >Add-ons / Side guides, adjustable</option>
+                                                        <option value="addons:casters" >Add-ons / Locking swivel casters</option>
+                                                        <option value="addons:encoder" >Add-ons / Encoder feedback kit</option>
+                                                        <option value="addons:guards" >Add-ons / Polycarbonate safety guards</option>
+                                                        <option value="addons:washdown" >Add-ons / IP66 washdown motor</option>
+                                                        <option value="addons:io" >Add-ons / PLC I/O junction box</option>
+                                                    </select></td>
+                        <td><select name="bcs_rules[3][target]">
+                                                        <option value="frame:w400" >Frame &amp; belt width / 400 mm belt</option>
+                                                        <option value="frame:w600" >Frame &amp; belt width / 600 mm belt</option>
+                                                        <option value="frame:w800" >Frame &amp; belt width / 800 mm belt</option>
+                                                        <option value="frame:w1000" >Frame &amp; belt width / 1000 mm belt</option>
+                                                        <option value="length:l3" >Conveyor length / 3 m</option>
+                                                        <option value="length:l6" >Conveyor length / 6 m</option>
+                                                        <option value="length:l9" >Conveyor length / 9 m</option>
+                                                        <option value="length:l12" >Conveyor length / 12 m</option>
+                                                        <option value="material:carbon" >Frame material / Powder coated carbon steel</option>
+                                                        <option value="material:ss304" >Frame material / Stainless steel 304</option>
+                                                        <option value="material:ss316" >Frame material / Stainless steel 316L</option>
+                                                        <option value="material:alu" >Frame material / Anodised aluminium profile</option>
+                                                        <option value="belt:pvc" >Belt type / PVC, smooth</option>
+                                                        <option value="belt:pu" >Belt type / Polyurethane, food grade</option>
+                                                        <option value="belt:modular" >Belt type / Modular plastic chain</option>
+                                                        <option value="belt:wire" >Belt type / Stainless wire mesh</option>
+                                                        <option value="drive:fixed" >Drive &amp; controls / Fixed speed, 0.37 kW</option>
+                                                        <option value="drive:vfd" >Drive &amp; controls / Variable speed with VFD</option>
+                                                        <option value="drive:servo" >Drive &amp; controls / Servo indexing drive</option>
+                                                        <option value="addons:sides" >Add-ons / Side guides, adjustable</option>
+                                                        <option value="addons:casters" >Add-ons / Locking swivel casters</option>
+                                                        <option value="addons:encoder" >Add-ons / Encoder feedback kit</option>
+                                                        <option value="addons:guards" >Add-ons / Polycarbonate safety guards</option>
+                                                        <option value="addons:washdown" selected="selected">Add-ons / IP66 washdown motor</option>
+                                                        <option value="addons:io" >Add-ons / PLC I/O junction box</option>
+                                                    </select></td>
+                        <td><input type="text" class="regular-text" name="bcs_rules[3][message]" value="316L washdown builds ship with the IP66 motor."></td>
+                    </tr>
+                                </tbody>
+            </table>
+        </section>
+
+        <section class="bcs-admin__card bcs-admin__card--wide" id="quotes">
+            <h2>Recent quote requests</h2>
+            <table class="widefat striped">
+                <thead><tr><th>Reference</th><th>Customer</th><th>Company</th><th>Total</th><th>Status</th></tr></thead>
+                <tbody>
+                                                    <tr>
+                        <td>RFQ-261218-0417</td>
+                        <td>Marta Lindqvist</td>
+                        <td>Halden Foods AB</td>
+                        <td>68,412.50</td>
+                        <td>new</td>
+                    </tr>
+                                    <tr>
+                        <td>RFQ-261217-2290</td>
+                        <td>Owen Price</td>
+                        <td>Price Packaging Ltd</td>
+                        <td>23,190.00</td>
+                        <td>quoted</td>
+                    </tr>
+                                    <tr>
+                        <td>RFQ-261215-8834</td>
+                        <td>Daniel Okafor</td>
+                        <td>Lagos Bottling Co.</td>
+                        <td>112,480.75</td>
+                        <td>won</td>
+                    </tr>
+                                    <tr>
+                        <td>RFQ-261212-1175</td>
+                        <td>Sofia Marchetti</td>
+                        <td>Marchetti Logistica</td>
+                        <td>9,870.00</td>
+                        <td>quoted</td>
+                    </tr>
+                                </tbody>
+            </table>
+        </section>
+
+        <p class="submit"><button type="submit" class="button button-primary">Save changes</button></p>    </form>
+</div>
+
+    <section class="bcs-elements-ref">
+      <h2>Bricks elements in the Commerce Studio category</h2>
+      <div class="bcs-elements-ref__grid">
+        <div><strong>B2B Product Configurator</strong><span>Product ID, heading, presets, volume matrix, drawer selector, accent colour</span></div>
+        <div><strong>Volume Pricing Table</strong><span>Product ID, tier columns or rows, savings badge, follow configurator</span></div>
+        <div><strong>Quote Drawer (RFQ)</strong><span>Drawer ID, title, floating trigger, success message</span></div>
+      </div>
+      <p class="bcs-elements-ref__tags">Dynamic tags: <code>{bcs_unit_price}</code> <code>{bcs_volume_tier}</code> <code>{bcs_lead_time}</code> <code>{bcs_spec_summary}</code></p>
+    </section>
+  </div>
+</div>
+<script>window.BCS_PREVIEW = true; window.BCS_PREVIEW_CATALOG = {"sku_prefix":"CV","name":"CV-Series Modular Belt Conveyor","base_price":4200,"currency":"USD","lead_days":15,"groups":[{"id":"frame","label":"Frame & belt width","type":"single","step":"Build","choices":[{"id":"w400","label":"400 mm belt","code":"400","price":0,"note":"Light parts, cartons up to 25 kg"},{"id":"w600","label":"600 mm belt","code":"600","price":780,"note":"General purpose, up to 60 kg"},{"id":"w800","label":"800 mm belt","code":"800","price":1460,"note":"Pallets and crates, up to 120 kg"},{"id":"w1000","label":"1000 mm belt","code":"1000","price":2380,"note":"Heavy loads, up to 200 kg"}],"default":"w600"},{"id":"length","label":"Conveyor length","type":"single","step":"Build","choices":[{"id":"l3","label":"3 m","code":"L3","price":0},{"id":"l6","label":"6 m","code":"L6","price":1150},{"id":"l9","label":"9 m","code":"L9","price":2240},{"id":"l12","label":"12 m","code":"L12","price":3480}],"default":"l6"},{"id":"material","label":"Frame material","type":"single","step":"Materials","choices":[{"id":"carbon","label":"Powder coated carbon steel","code":"CS","price":0},{"id":"ss304","label":"Stainless steel 304","code":"S4","price":0,"percent":18,"lead_days":5},{"id":"ss316","label":"Stainless steel 316L","code":"S6","price":0,"percent":31,"lead_days":8},{"id":"alu","label":"Anodised aluminium profile","code":"AL","price":-260}],"default":"carbon"},{"id":"belt","label":"Belt type","type":"single","step":"Materials","choices":[{"id":"pvc","label":"PVC, smooth","code":"PVC","price":0},{"id":"pu","label":"Polyurethane, food grade","code":"PU","price":340},{"id":"modular","label":"Modular plastic chain","code":"MPC","price":690},{"id":"wire","label":"Stainless wire mesh","code":"WM","price":980,"lead_days":6}],"default":"pvc"},{"id":"drive","label":"Drive & controls","type":"single","step":"Drive","choices":[{"id":"fixed","label":"Fixed speed, 0.37 kW","code":"FS","price":0},{"id":"vfd","label":"Variable speed with VFD","code":"VFD","price":860},{"id":"servo","label":"Servo indexing drive","code":"SRV","price":2150,"lead_days":7}],"default":"vfd"},{"id":"addons","label":"Add-ons","type":"multi","step":"Drive","choices":[{"id":"sides","label":"Side guides, adjustable","code":"SG","price":210},{"id":"casters","label":"Locking swivel casters","code":"LC","price":185},{"id":"encoder","label":"Encoder feedback kit","code":"EN","price":420},{"id":"guards","label":"Polycarbonate safety guards","code":"PG","price":530},{"id":"washdown","label":"IP66 washdown motor","code":"WD","price":640},{"id":"io","label":"PLC I/O junction box","code":"JB","price":375}],"default":["sides"]}],"tiers":[{"min":1,"max":4,"discount":0},{"min":5,"max":9,"discount":6},{"min":10,"max":24,"discount":11},{"min":25,"max":49,"discount":16},{"min":50,"max":null,"discount":21}],"rules":[{"type":"requires","when":{"group":"drive","choice":"servo"},"needs":{"group":"addons","choice":"encoder"},"message":"Servo indexing needs the encoder feedback kit."},{"type":"excludes","when":{"group":"material","choice":"alu"},"blocks":{"group":"frame","choice":"w1000"},"message":"Aluminium profile is not rated for the 1000 mm frame."},{"type":"excludes","when":{"group":"belt","choice":"wire"},"blocks":{"group":"material","choice":"alu"},"message":"Wire mesh belts are only supplied on steel frames."},{"type":"requires","when":{"group":"material","choice":"ss316"},"needs":{"group":"addons","choice":"washdown"},"message":"316L washdown builds ship with the IP66 motor."}],"product_id":0}; window.BCS_PREVIEW_PRESETS = [{"id":"standard","label":"Standard line","options":{"frame":"w600","length":"l6","material":"carbon","belt":"pvc","drive":"vfd","addons":["sides"]}},{"id":"food","label":"Food grade washdown","options":{"frame":"w600","length":"l6","material":"ss316","belt":"pu","drive":"vfd","addons":["sides","washdown"]}},{"id":"indexing","label":"Servo indexing cell","options":{"frame":"w400","length":"l3","material":"ss304","belt":"modular","drive":"servo","addons":["encoder","guards","io"]}}];</script>
+<script src="../assets/js/bcs-pricing.js"></script>
+<script src="../assets/js/bcs-configurator.js"></script>
+<script src="../assets/js/bcs-volume-table.js"></script>
+<script src="../assets/js/bcs-quote-drawer.js"></script>
+<script src="preview.js"></script>
+</body>
+</html>
